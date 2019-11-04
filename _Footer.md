@@ -45,7 +45,6 @@ These visualizations display trends of suicide in the United States
 4. We will give feedback and will address challenges in person by discussing in a group what is best for the team.
 
 ### 6.0 Questions for Teaching Team
-How are you, Yash?\
 How heavy will the workload for each part of the assignment be each week?\
 Will there be a clear way to divide up each part of an assignment?
 

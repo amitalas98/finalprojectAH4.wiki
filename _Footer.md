@@ -27,7 +27,7 @@ We will address this issue by proposing an education program implementation into
 
 ### 4.0 Information Visualizations
 <img src = "https://www.cdc.gov/nchs/images/databriefs/301-350/db330_fig1.png">
-![Suicide Rates Rising](visualization-Images/suicide-rising-rates.png)
+<img src = "https://ichef.bbci.co.uk/news/624/cpsprodpb/C163/production/_101970594_suicide_chart-nc.png">
 
 ### 5.0 Team Coordination
 1. Meeting Times:

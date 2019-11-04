@@ -26,7 +26,7 @@ We will address this issue by proposing an education program implementation into
 * Data Set 2: [US Unemployment Rates by County 1990-2016](https://www.kaggle.com/jayrav13/unemployment-by-county-us)
 
 ### 4.0 Information Visualizations
-![Suicide Rates by Sex](visualization-Images/suicide-rates-by-sex.png)
+<img src = "https://www.cdc.gov/nchs/images/databriefs/301-350/db330_fig1.png">
 ![Suicide Rates Rising](visualization-Images/suicide-rising-rates.png)
 
 ### 5.0 Team Coordination

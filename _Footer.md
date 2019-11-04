@@ -12,7 +12,8 @@ Autumn 2019
 2. What is the problem?
 3. Why does it matter?\
 This matters because the trend of people committing suicide has been rising in the United States, this means more lives are being lost and could of been prevented. This also matters because it affects a lot of people around us and the country, especially in a stress-filled university like the UW. Moreover, preventing suicide will also promote positive energy in society and contribute to overall healthy growth for years to come.
-4. How it will be addressed?
+4. How it will be addressed?\
+We will address this issue by proposing an education program implementation into schools across the United States to better educate, normalize, and help children, teens, and young adults about suicide, depression, and handling their mental health. This will help to lessen suicide attempts of young people and prepare the future generations of adults to seek help and spend time with their mental health issues. To help adults in the USA, we propose work time seminar that will teach and help the employees of companies about
 
 ### 2.0 Research Questions
 * Research Question 1: How do factors like unemployment rates, poverty percentage, and profession contribute to each state’s suicide rate?

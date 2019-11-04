@@ -10,7 +10,8 @@ Autumn 2019
 ### 1.0 Introduction
 1. Problem Situation:
 2. What is the problem?
-3. Why does it matter?
+3. Why does it matter?\
+This matters because the trend of people committing suicide has been rising in the United States, this means more lives are being lost and could of been prevented. This also matters because it affects a lot of people around us and the country, especially in a stress-filled university like the UW. Moreover, preventing suicide will also promote positive energy in society and contribute to overall healthy growth for years to come.
 4. How it will be addressed?
 
 ### 2.0 Research Questions

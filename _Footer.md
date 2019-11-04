@@ -27,9 +27,9 @@ We will address this issue by proposing an education program implementation into
 
 ### 4.0 Information Visualizations
 These visualizations display trends of suicide in the United States
-<img src = "https://www.cdc.gov/nchs/images/databriefs/301-350/db330_fig1.png">  
-**Figure 1** This image shows the trends and disparities of men and women through the years 1999 to 2017  
-<img src = "https://ichef.bbci.co.uk/news/624/cpsprodpb/C163/production/_101970594_suicide_chart-nc.png">
+![](https://www.cdc.gov/nchs/images/databriefs/301-350/db330_fig1.png)
+**Figure 1** This image shows the trends and disparities of men and women through the years 1999 to 2017\
+![](https://ichef.bbci.co.uk/news/624/cpsprodpb/C163/production/_101970594_suicide_chart-nc.png)
 **Figure 2** This image shows the rates of suicide rate growth from the years 1999 to 2016
 
 ### 5.0 Team Coordination

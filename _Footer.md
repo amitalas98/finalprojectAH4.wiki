@@ -25,7 +25,6 @@ What programs, societal changes, and overall trends have led to more people avoi
 
 ### 3.0 Possible Data Sets
 * Data Set 1: [US Suicides per State](https://wisqars.cdc.gov:8443/cdcMapFramework/mapModuleInterface.jsp)
-
 * Data Set 2: [US Census Demographic Data](https://www.kaggle.com/muonneutrino/us-census-demographic-data)
 
 ### 4.0 Information Visualizations

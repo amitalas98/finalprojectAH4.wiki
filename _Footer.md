@@ -24,8 +24,9 @@ How do factors like unemployment rates, poverty percentage, and profession contr
 What programs, societal changes, and overall trends have led to more people avoiding suicide? What has done the opposite?
 
 ### 3.0 Possible Data Sets
-* Data Set 1: [Suicide Rate Overview 1985 to 2016](https://www.kaggle.com/russellyates88/suicide-rates-overview-1985-to-2016)
-* Data Set 2: [US Unemployment Rates by County 1990-2016](https://www.kaggle.com/jayrav13/unemployment-by-county-us)
+* Data Set 1: [US Suicides per State](https://wisqars.cdc.gov:8443/cdcMapFramework/mapModuleInterface.jsp)
+
+* Data Set 2: [US Census Demographic Data](https://www.kaggle.com/muonneutrino/us-census-demographic-data)
 
 ### 4.0 Information Visualizations
 These visualizations display trends of suicide in the United States 

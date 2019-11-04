@@ -8,7 +8,8 @@ University of Washington
 Autumn 2019
 
 ### 1.0 Introduction
-1. Problem Situation:
+1. Problem Situation:\
+The stakeholders in the problem of suicide in the United States is everyone and especially those suffering with a mental illness. The setting of this problem stems from many factors of the contemporary world including unemployment, income, and profession. Excess pressure from any of these categories can push someone into a depression and, depending on the course of events after that, lead to self harm or death. Up until recent years, mental health and treatment has been far from normalized so policies and ethics around it are still fairly new as children and adults seek treatment. This can pose a challenge that people do not feel extremely comfortable seeking help for their mental needs and can lead to many people suffering alone. Society and social media in the United States especially today rides on a key value of appearing as if life is perfect, flawless, and effortless; this can directly contribute to someone’s mental health and make them feel outcasted or ashamed if they feel different.
 2. What is the problem?
 3. Why does it matter?\
 This matters because the trend of people committing suicide has been rising in the United States, this means more lives are being lost and could of been prevented. This also matters because it affects a lot of people around us and the country, especially in a stress-filled university like the UW. Moreover, preventing suicide will also promote positive energy in society and contribute to overall healthy growth for years to come.

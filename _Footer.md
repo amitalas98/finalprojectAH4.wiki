@@ -39,6 +39,7 @@ These visualizations display trends of suicide in the United States
 * Friday: 3:30 - 6:30(back up)
 
 2. Individual goal(s) for the project and your roles:\
+\
 Adrianna Mitalas: My goal for this project is to understand and analyze trends in the United States, find correlations between them, and apply them to my personal life and those around me. My role in the group is to organize our documents and make sure we are on track with progress.\
 \
 Betty Kao: My goal for this project is to understand the reasons for the increase in the suicide rate and I hope I can find out the solution to solve the issue. I believe I am a helper in our group. I can help my groupmate do whatever they need.\

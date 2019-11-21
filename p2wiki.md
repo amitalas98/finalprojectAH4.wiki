@@ -1,72 +1,101 @@
-# *Appendix: P2: Report Outline* #
-
-#NEW ONE#
-
+# *P2: Technical Report* #
 ## Suicide Rates in the United States ##
 ### Project: finalprojectAH4 ###
 #### Adrianna Mitalas, Betty Kao, Bobin Hu, and William Yu
-Info-201: Technical Foundations of Informatics
-The Information School
-University of Washington
-Autumn 2019
+Info-201: Technical Foundations of Informatics  
+The Information School  
+University of Washington  
+Autumn 2019  
 
 ### 1.0 Introduction
-1. **Problem Situation:**\
-The stakeholders in the problem of suicide in the United States is everyone and especially those suffering with a mental illness. The setting of this problem stems from many factors of the contemporary world including unemployment, income, and profession. Excess pressure from any of these categories can push someone into a depression and, depending on the course of events after that, lead to self harm or death. Up until recent years, mental health and treatment has been far from normalized so policies and ethics around it are still fairly new as children and adults seek treatment. This can pose a challenge that people do not feel extremely comfortable seeking help for their mental needs and can lead to many people suffering alone. Society and social media in the United States especially today rides on a key value of appearing as if life is perfect, flawless, and effortless; this can directly contribute to someone’s mental health and make them feel outcasted or ashamed if they feel different.
-2. **What is the Problem?**\
-The problem is the continuous rising of suicide rates in the United States and the disparities between the rates in each of the states. In addition, this exposes the problem with mental health care and intervention to those who have suicidal tendencies in the United States. Idaho has some of the highest rate growth from 1985-2015 while Nevada has gone down 1%. 
-3. **Why does it matter?**\
+1. **Problem Situation:**  
+The stakeholders in the problem of suicide in the United States is everyone and especially those suffering with a mental illness. The setting of this problem stems from many factors of the contemporary world including unemployment, income, and poverty. Excess pressure from any of these categories can push someone into a depression and, depending on the course of events after that, lead to self harm or death. Up until recent years, mental health and treatment has been far from normalized so policies and ethics around it are still fairly new as children and adults seek treatment. This can pose a challenge that people do not feel extremely comfortable seeking help for their mental needs and can lead to many people suffering alone. Society and social media in the United States especially today rides on a key value of appearing as if life is perfect, flawless, and effortless; this can directly contribute to someone’s mental health and make them feel outcasted or ashamed if they feel different.
+2. **What is the Problem?**  
+The problem is the continuous rising of suicide rates in the United States and the disparities between the rates in each of the states. In addition, this exposes the problem with mental health care and intervention to those who have suicidal tendencies in the United States. Idaho has some of the highest rate growth from 1985-2015 while Nevada has gone down 1%.
+3. **Why Does it Matter?**  
 This matters because the trend of people committing suicide has been rising in the United States, this means more lives are being lost and could of been prevented. This also matters because it affects a lot of people around us and the country, especially in a stress-filled university like the UW. Moreover, preventing suicide will also promote positive energy in society and contribute to overall healthy growth for years to come.
-4. **How it Will Be Addressed?**\
-We will address this issue by proposing an education program implementation into schools across the United States to better educate, normalize, and help children, teens, and young adults about suicide, depression, and handling their mental health. This will help to lessen suicide attempts of young people and prepare the future generations of adults to seek help and spend time with their mental health issues. To help adults in the USA, we propose work time seminar that will teach and help the employees of companies about the importance of their mental health and what to do in crisis situations.
+4. **How it Will Be Addressed?**  
+We will address this issue by proposing an education program implementation into schools across the United States to better educate, normalize, and help children, teens, and young adults about suicide, depression, and handling their mental health. This will help to lessen suicide attempts of young people and prepare the future generations of adults to seek help and spend time with their mental health issues. To help adults in the USA, we propose work time seminar that will teach and help the employees of companies about the importance of their mental health and what to do in crisis situations. Our goal is to start the conversation about the normality of mental health issues and remove their associated stigmas.
 
 ### 2.0 Research Questions
-* Research Question 1: \
-How do factors like unemployment rates, poverty percentage, and profession contribute to each state’s suicide rate?
-* Research Question 2: \
-What programs, societal changes, and overall trends have led to more people avoiding suicide? What has done the opposite?
+* **Research Question 1:**  
+How do factors like unemployment rates, poverty percentages, and income contribute to each state’s suicide rate?
+* **Research Question 2:**   
+Between 2000 and 2015, what has been the trend of suicide rates for each state? Has it improved or worsened? If so, what sort of interventions and factors played a role?
 
 ### 3.0 Possible Data Sets
-* Data Set 1: [US Suicides per State](https://wisqars.cdc.gov:8443/cdcMapFramework/mapModuleInterface.jsp)\
-This data set comes from the Fatal Injury Mapping. Included in this dataset is the rate of suicide for each state in the US through a number of years. This includes data from all 50 states and Washington D.C with 4 different time frames. Attributes inside the data frame include the population of each state, the amount of suicide-related deaths, and the unsmoothed crude rate’ of suicide for each state. 
-* Data Set 2: [US Census Demographic Data](https://www.kaggle.com/muonneutrino/us-census-demographic-data)\
-This data set was collected by the US Census Bureau. It examines the total population of the United States and breaks it down into ethnic and gender characteristics. It also examines factors such as income, poverty, and employment. These attributes provide a comprehensive overview of the situation in each county and state. In the county dataset, there are 3221 observations and 37 attributes.
+* **Data Set 1: Unemployment and Suicide Rates**  
+The combined dataset *unemployment_scatterplot_df.csv* comes from two sources and has been cleaned to represent the unemployment and suicide rate per state in the years 2000, 2005, 2010 and 2015. There are 187 observations and 8 variables, with the variables being State, Year, rate_sum, Cause.Name, Deaths, Population, Unemployment.Rate and Suicide.Rate. These variables are explained in **Appendix 1: Data Dictionary**. The strengths of the *unemployment_scatterplot_df.csv* dataset are its robust nature, as quantifiable and holistic data are provided for all available states, and its direct correlation to our research questions. The weakness of this dataset is that the Unemployment 'state' column is missing the states of Georgia, Florida and Alaska. During the merging of the two sources, we have correspondingly removed those states from the suicide dataset. This has resulted in an incomplete dataset that may impact our visualizations. The original [US Suicides Per State](https://data.cdc.gov/NCHS/NCHS-Leading-Causes-of-Death-United-States/bi63-dtpu?fbclid=IwAR0EQq89YTaLq7Icqp-mWrjT7fuokDmkascnVtTxqPVzpKRCMxL0R63IDik) dataset comes from the National Centre For Health Statistics. In this dataset are the age-adjusted death rates for the 10 leading causes of death in the United States beginning in 1999, with data being collected from all resident death certificates filed in the 50 states and the District of Columbia using demographic and medical characteristics. The attributes inside the data frame include the 'Year' of death, '113 Cause Name' for details behind the death, 'Cause Name' for category of the death , the 'State' where this death occurred, the total number of cause-related 'Deaths' and deaths per 100,000 of the population in 'Age-adjusted Death Rates'. The *four_years_state_suicide.csv* subset was created by using dplyr to filter and select our areas of interest. The code used is in *datacleaning.R* and *make_new_year.R*. Likewise, the original [Unemployment](https://www.kaggle.com/jayrav13/unemployment-by-county-us/data) dataset comes from the Bureau of Labor Statistics. In this dataset, the year, month, state, county and unemployment rate are specified. The *unemployment_rate_grouped.csv* subset was created using dplyr to filter and select our areas of interest. The unemployment rate per month was averaged out to create an annual unemployment rate. The code used is in *edit_unemployment_table.R*.
+
+* **Data Set 2: Income and Suicide Rates**  
+The combined dataset *income_scatterplot_df.csv* comes from two sources and has been cleaned to represent the median income and suicide rate per state in the years 2000, 2005, 2010 and 2015. There are 200 observations and 8 variables, with the variables being State, Year, Income, Cause.Name, Deaths, Population, Suicides, Suicides.Rate. These variables are explained in **Appendix 1: Data Dictionary**. The strengths of the *income_scatterplot_df.csv* dataset are its robust nature, as quantifiable and holistic data are provided for all states, and its direct correlation to our research questions. The presence of all states, unlike Data Set 1, means that a complete map visualization is possible, allowing for easy interpretation and comparison of different states. A weakness of this dataset is the lack of a national average to act as a benchmark for both the suicide rate and the median income. The original [US Suicides Per State](https://data.cdc.gov/NCHS/NCHS-Leading-Causes-of-Death-United-States/bi63-dtpu?fbclid=IwAR0EQq89YTaLq7Icqp-mWrjT7fuokDmkascnVtTxqPVzpKRCMxL0R63IDik) dataset remains the same as the one used in Data Set 1: Unemployment and Suicide Rates. Meanwhile, the original [Income](www2.census.gov/programs-surveys/cps/techdocs/cpsmar19.pdf) dataset comes from the Bureau of Labor Statistics. In this dataset, the state, year and median income are specified. The *income_data.csv* subset was created using dplyr to filter and select our areas of interest. The median income per state had additional years that were removed using NULL, and subsequently manually deleted. The code used is in *income.R*.
+
+* **Data Set 3: Poverty Rate and Suicide Rates**  
+The combined dataset *poverty_scatterplot_df.csv* comes from two sources and has been cleaned to represent the poverty rate and suicide rate per state in the years 2000, 2005, 2010 and 2015. There are 200 observations and 7 variables, with the variables being State, Year, Poverty.Rate, Cause.Name, Deaths, Population, Suicide.Rate. These variables are explained in **Appendix 1: Data Dictionary**.  The strengths of the *poverty_scatterplot_df.csv* dataset are its robust nature, as quantifiable and holistic data are provided for all states, and its direct correlation to our research question. A weakness of this dataset is the usage of an annualised poverty rate as it does not account for seasonal layoffs and other circumstances. A month-by-month poverty rate would provide more information on the correlation between poverty rate and suicide rates. However to maintain consistency with other datasets, annualised data was selected. The original [US Suicides Per State](https://data.cdc.gov/NCHS/NCHS-Leading-Causes-of-Death-United-States/bi63-dtpu?fbclid=IwAR0EQq89YTaLq7Icqp-mWrjT7fuokDmkascnVtTxqPVzpKRCMxL0R63IDik) dataset remains the same as the one used in Data Set 1: Unemployment and Suicide Rates. Meanwhile, the original [Poverty](https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-poverty-people.html) dataset comes from the United States Census Bureau. In this dataset, the state, the total population, the amount of individuals in poverty, the standard error of the numbers, poverty as a proportion of the total population and the standard error of the poverty proportion are specified for the years 1980 to 2018. The *povertypercentagebystate.csv* subset was created by manually copying relevant cells into an excel spreadsheet.
 
 ### 4.0 Information Visualizations
-These visualizations display trends of suicide in the United States 
+**Visualization 1**  
+To clearly outline the relationship between unemployment, income and poverty rates on the suicide rate per state (as outlined in Research Question 1), our team considered the following criteria to select a suitable visualization:
 
-![](https://www.cdc.gov/nchs/images/databriefs/301-350/db330_fig1.png)
-**Figure 1** This image shows the trends and disparities of men and women through the years 1999 to 2017 
+* Ease of visibility and distinguishability of data points
+* Illustration of trends across the years
+* Shows the relationship between two variables
+* Ability to cross-compare the states
+* Interactivity (eg. a pop-up) for further information
 
-![](https://ichef.bbci.co.uk/news/624/cpsprodpb/C163/production/_101970594_suicide_chart-nc.png)
-**Figure 2** This image shows the rates of suicide rate growth from the years 1999 to 2016
+Subsequently, our team decided on an **interactive scatter plot**. To aid in visibility and comparison, each scatter plot had the same y-label 'Suicide.Rate/100' and a trend and variance line. A quick glance would allow users to determine which data points were outliers or performed the best. As it was difficult to compare 4 different years in a single scatter plot, we included sides bars with options '2000', '2005', '2010' and '2015' to allow the user to select their year of interest. Although this method it more difficult to compare across years, the scatter plot had fewer points and shapes that could potentially distract the user's attention. However, to facilitate cross year comparisons and observe each data point, our team used plotly to add an interactive component. A user of our shiny application could hover over a data point upon selecting a year and find out details on the unemployment rate /income/poverty rate and the suicide rate for a given state. This allowed points to be distinguishable and manually tracked.
 
-### 5.0 Team Coordination
-1. Meeting Times:
-* Monday: 3:30pm - 6:30pm
-* Tuesday: 9am - 10am(back up)
-* Friday: 3:30 - 6:30(back up)
+**Visualization 2**  
+As outlined in Research Question 2, our team wanted to find out the trend of suicide rates for each state and come to a reasonable conclusion. Our team considered the following criteria to select a suitable visualization:
 
-2. Individual goal(s) for the project and your roles:\
-\
-Adrianna Mitalas: My goal for this project is to understand and analyze trends in the United States, find correlations between them, and apply them to my personal life and those around me. My role in the group is to organize our documents and make sure we are on track with progress.\
-\
-Betty Kao: My goal for this project is to understand the reasons for the increase in the suicide rate and I hope I can find out the solution to solve the issue. I believe I am a helper in our group. I can help my groupmate do whatever they need.\
-\
-Bobin Hu: I hope this project will build my skills in analyzing large data sets and presenting the information in an effective way. I also want to find out how suicide is linked to various social factors. My role will be collecting information from the Internet.\
-\
-William Yu: I wish to better understand the impact mental health has on individuals my age. The opportunity to work on such a dataset, analyse trends with industry-standard techniques and build a solid foundation would prove beneficial to my future technology career. My role in this group is to input ideas, double-check on completed work and collaborate with my fellow team members such that we can grow in a mutually supportive environment. 
+* The ability to compare the level of suicide rates across several locations at a glance
+* A medium to contextualising our data on the real world
+* Interactivity (eg. pop ups) for further information
 
-3. We are communicating weekly on messenger and in section
+Subsequently, our team decided on an **interactive map** to show the number of suicide rates for each state in given years. The use of a legend with different colors and circle sizes allows for an easy comaprison across the states. For example, if we compared California and Florida in 2015, the color and circle size is both darker and larger respectively for California. These details help users easily distinguish the relative severity of suicide rates across the United States. Furthermore, the interactive map allows the data to be overlayed on their corresponding states. This contextualizes to the user the impact of suicide on communities. Similar to visualization 1, our team found it difficult to compare 4 years in a single map. We included side bars with options '2000', '2005', '2010' and '2015' to allow the user to select their year of interest. By clicking different options, the shade and circle size per state would change. This change would help with identifying which state's suicide rates worsened or improved.  
 
-4. We will give feedback and will address challenges in person by discussing in a group what is best for the team.
+### 5.0 Technical description of Shiny application  
+Our team loaded all of our data sets through csv files and reading it into R. The major libraries of data we used were the National Centre For Health Statistics, US Department of Labor's Bureau of Labor Statistics, and the United States Census Bureau. We organized our code by csv files pertaining to the subject and section of our Shiny App. We hope to be answering the questions of correlation between different variables in a person’s life and the rate of suicide depending on those variables. Our shiny app is comprised tabs including an introduction to express the background and research questions, our 4 visualizations, a conclusion, the technology we used, and a page about our group. For the 3 scatter plot graphs, we are comparing one social-economic variable (income, poverty, and unemployment) to the number of suicide per state for the years 2000, 2005, 2010, and 2015. To take information from the user, shiny displays a radio button box with each of the years and displays the appropriate data on a scatter plot for each. To create these graphs we used ggplot and used plotly to make them interact (displaying the appropriate state, suicide rate, and manipulated factor). For the interactive map (using leaflet), we used a map of the United States that is divided by states and we put circles, which have distinct sizes and colors, to define the difference between the number of people that commit suicide in each state. Correspondingly, the larger the size of the circle the more individuals who commit suicide in that state. Likewise, we provided the data for the years 2000, 2005, 2010, and 2015 to represent 4 different time periods. Using checkboxes, shiny can take information from the user and display the appropriate data on the map. In our case, checking a checkbox would display an interactive map for that checked year. The rationale behind our decision to use a checkbox is that we want provide users the ability to easily compare across different years. However, we are still finding ways to make it work, as users can only use checkbox like radio button box to display the data for one year.
 
-### 6.0 Questions for Teaching Team
-- How heavy will the workload for each part of the assignment be each week?
-- Will there be a clear way to divide up each part of an assignment?
-- How do we track changes in the repository, especially when there are multiple commits and pushes at the same time?
-- What's the overall weighting of this assignment?
+### 6.0 Conclusion
+In conclusion, our project successfully visualized and answered our 2 research questions. It was strong in depicting the data, was interactive and showed the correlation between different factors and the suicide rate. However, it was weak in depicting data for all 4 years and showing the trend over time. The main lessons that our team learnt was that communication, good attitude and teamwork are crucial for success. As we are all novice coders, learning can be tough but with the right support we can all succeed. Our project allowed us to have a greater understanding of the severity of the suicide situation and better appreciate the need to remove that stigma. Our team would love to work in the health care industry, consulting industry, technology industry and start-up space. 
 
 ### 7.0 References
-Hedegaard, Holly, et al. “Products - Data Briefs - Number 330 - September 2018.” *Centers for Disease Control and Prevention*, Centers for Disease Control and Prevention, 3 Oct. 2018, www.cdc.gov/nchs/products/databriefs/db330.htm.  
-Prasad, Ritu. “Why US Suicide Rate Is On the Rise.” *BBC News*, BBC, 11 June 2018, www.bbc.com/news/world-us-canada-44416727.
+* Prasad, Ritu. “Why US Suicide Rate Is On the Rise.” *BBC News*, BBC, 11 June 2018, www.bbc.com/news/world-us-canada-44416727
+* US Census Bureau. “Historical Income Tables: Households.” *Historical Income Tables: Households*, 29 Aug. 2019, https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-income-households.html.
+* Ravaliya, Jay. “US Unemployment Rate by County, 1990-2016.” *Kaggle*, 22 May 2017, https://www.kaggle.com/jayrav13/unemployment-by-county-us/data?fbclid=IwAR3tmYHZebM2X5PgeNbVenMi1xqCRvxrZzN39SPsAYnUTwLJgTk8NYRSJ6I.
+* “U.S. Population by State, 1790 to 2015.” *Infoplease*, Infoplease, https://www.infoplease.com/us/population/us-population-state-1790-2015?fbclid=IwAR1Sn8m_55yMqAQKTdP8kx-RYmCLOeLZngT-H-IMeQcUQsZBnJTN-GxrqPI.
+* US Census Bureau. "Historical Poverty Tables: People and Families - 1959 to 2018". *Historical Poverty Tables: People and Families - 1959 to 2018*, 27 August 2019, https://www.census.gov/data/tables/time-series/demo/income-poverty/historical-poverty-people.html
+
+### Appendix 1: Data Dictionary
+| Variable Name | Description     | Data Type      | Measurement Type |
+| :------------- | :------------- | :------------- |  :-------------  |
+| State         | A state within the United States  |  Characters | Nominal |
+| Year        | The year in which the data was collected and analysed | Integers             | Interval |
+| rate_sum       |  The % of unemployed   |  Float             | Ratio |
+| Cause.Name         | The cause of death for an individual      |  Characters              | Nominal |
+| Deaths    | The number of deaths caused by suicide in a given state    |  Integers              | Ratio |
+| Population        | The number of people living in a given state      |  Integers         | Nominal |
+| Unemployment.Rate       | The percentage of unemployed individuals out of the total population in a given state    |  Float            | Ratio |
+| Suicide.Rate        | The percentage of sucides out of the total population in a given state      |  Float             | Ratio |
+| Income        | The median annual income of individuals in a given state     |  Float              | Ratio |
+| Suicides    | The number of suicides in a given state      |  Integers      | Nominal |
+| Poverty.Rate        | The percentage of individuals living beneath the poverty line out of the total population in a given state   |  Float              | Ratio |
+
+### Appendix 2: Reflections
+**Adrianna:** From this experience I learned how to use the Shiny app to create professional looking servers that help to display and convey information to the user. I found it satisfying loading the entire app up and seeing all of our work displayed and how we envisioned it. I found it frustrating when little things like syntax or variable names would completely break the code and we would spend hours trying to figure out the cause. Going forward I will work to make my code more uniform, organize, and experiment more with creating different visualizations to convey my data.
+
+**Betty:** During the making of the project, I have improved the skills of creating Shiny, interactive map, and know how to quickly find the information that I want online. I feel really satisfied when I found the error that I made and fixed it. However, sometimes the small error would cost the code doesn’t work at all, and that would be the time that I feel really frustrated. In the future, I will start doing the project earlier than this time, since I didn’t have time to ask TA my question on coding. I found out this project make me become a thinker. The project helps me think about something that I would not think normally. For instance, thinking about why there are so many people commit suicide in U.S per year. This project makes me reflect the world and reflect on myself too. I hope after the project, after seeing all of the data, I can find the answers to my questions.
+
+**Kevin:** I have learned lots of skills by building this web app. First, I am more experienced with coding in shiny. At first, I was confused about how the ui and the server work together to let the app interact with the users. Then, I read the examples in the textbook, which really deepened my understandings of shiny.  Second, I gained the ability to gather useful information from the Internet. For instance, I found the dataset that was ideal for analyzing the relationship between the unemployment rate and the suicide rate. Furthermore, I used the dplyr package to manipulate the dataset to facilitate creating the visualization. Therefore, my ability to work with data tables was also enhanced. This project also elevates my skills in working in a group. Every one of us had a specific part of the project to be responsible for. Nonetheless, we also helped each other out when technical issues arose. This experience would help me in the future when I work in a group again.
+
+**William:** The experience of working in a team and dealing with a completely new coding language was both a challenge and a learning curve. I have learnt how to utilise the R coding language to generate graphs, interactive visualizations and manipulating data. The process of learning new things, understanding their applications and utilising what was taught to complete different parts of the project gave me both satisfaction and frustration. Satisfaction at the completion of a hard component but frustration at being stuck at a spot for a few hours due to a minor mistake. The usage of github to serve as a team repository, and the respective issues with merge conflicts and errors was a frustrating experience. However, a positive mindset and cooperative team spirit helped me overcome these challenges. In the future, I would watch some youtube before taking on a hard coding part to brush up my knowledge and better manage my frustrations. I believe this project has developed my identity as a innovator and coder.
+
+### Appendix 3: Use of Envisioning Cards
+**Remembering and Forgetting:** *Create a scenario exploring the benefits and risks of how your system affects remembering and forgetting now, in 10 years, and in 50 years.*
+
+We used this card when discussing what this might convey to users interacting with this data. Our data shows that suicide rates are rising and so this may convey a gloom or depressing picture as users see how it effects each state.
+
+**Consider Children:** *How might the system influence the child’s learning or play with other children?*
+
+We used this card when discussing how a little kid might react to this data about people dying. We hope that seeing this data will help them to understand that a lot of people struggle with life and suicide nationwide. The outcome will be hopefully less bullying and more normalizing suicide and helping with the struggle.

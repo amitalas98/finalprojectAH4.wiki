@@ -34,7 +34,7 @@ This data set was collected by the US Census Bureau. It examines the total popul
 These visualizations display trends of suicide in the United States.   
 ![Suicide Rates by Sex](/Proposal/visualization-Images/suicide-rates-by-sex.png)  
 **Figure 1** This image shows the trends and disparities of men and women through the years 1999 to 2017.
-![Suicide Rates Rising](/Proposal/visualization-Images/suicide-rising-rates.png)  
+![Suicide Rates Rising](/Proposal/visualization-Images/suicide-rising-rates.png)   
 **Figure 2** This image shows the rates of suicide rate growth from the years 1999 to 2016.
 
 ### 5.0 Team Coordination
